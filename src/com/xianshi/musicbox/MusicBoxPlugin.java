@@ -146,7 +146,7 @@ public class MusicBoxPlugin extends JavaPlugin implements CommandExecutor, TabCo
         if (nextTask != null) { nextTask.cancel(); nextTask = null; }
         if (current != null) stopSound(current);
         current = song;
-        Bukkit.dispatchCommand(Bukkit.getConsoleSender(), "execute as @a at @s run playsound " + song.sound() + " master @s ~ ~ ~ 1 1 1");
+        Bukkit.dispatchCommand(Bukkit.getConsoleSender(), "execute as @a at @s run playsound " + song.sound() + " master @s ~ ~ ~ 100000 1 1");
         broadcast("&d[MusicBox] &7正在播放：&b" + song.display() + " &8(" + fmt(song.duration) + ")");
         nextTask = Bukkit.getScheduler().runTaskLater(this, this::playNext, (song.duration + 2L) * 20L);
     }

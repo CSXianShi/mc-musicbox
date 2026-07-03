@@ -62,3 +62,9 @@ jar cMf MusicBox.jar -C build/classes .
 ## Install
 
 Copy `MusicBox.jar` into the server `plugins/` directory and restart the server.
+
+## Changelog
+
+### v1.0.2
+
+- Changed playback command volume/range from `1` to `100000` so long music remains audible when players move away from the original play position.

@@ -54,6 +54,11 @@ public class MusicBoxPlugin extends JavaPlugin implements CommandExecutor, TabCo
         songs.add(new Song("past_life", "past life", "Ariana Grande", 216));
         songs.add(new Song("hate_that_i_made_you_love_me", "hate that i made you love me", "Ariana Grande", 198));
         songs.add(new Song("the_cure", "the cure", "Olivia Rodrigo", 297));
+        songs.add(new Song("wink_wink", "Wink Wink", "Charli xcx", 136));
+        songs.add(new Song("lose_my_mind", "Lose My Mind (feat. Doja Cat)", "Don Toliver", 212));
+        songs.add(new Song("drive", "Drive", "Ed Sheeran", 190));
+        songs.add(new Song("just_keep_watching", "Just Keep Watching", "Tate McRae", 149));
+        songs.add(new Song("messy", "Messy", "ROSE", 186));
     }
 
     @Override public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {

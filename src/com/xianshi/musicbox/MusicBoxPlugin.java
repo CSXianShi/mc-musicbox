@@ -59,6 +59,10 @@ public class MusicBoxPlugin extends JavaPlugin implements CommandExecutor, TabCo
         songs.add(new Song("drive", "Drive", "Ed Sheeran", 190));
         songs.add(new Song("just_keep_watching", "Just Keep Watching", "Tate McRae", 149));
         songs.add(new Song("messy", "Messy", "ROSE", 186));
+        songs.add(new Song("main_theme_eu4", "Main Theme (From the Europa Universalis IV Soundtrack)", "Andreas Waldetoft", 272));
+        songs.add(new Song("deep_space_travels", "Deep Space Travels", "Andreas Waldetoft", 450));
+        songs.add(new Song("main_theme_allies", "Main Theme: Allies", "Andreas Waldetoft", 353));
+        songs.add(new Song("operation_barbarossa", "Operation Barbarossa", "Andreas Waldetoft", 185));
     }
 
     @Override public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {

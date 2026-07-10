@@ -22,7 +22,7 @@ OP/admin:
 
 Only `/music` is registered for normal use. Bukkit may still expose the namespaced fallback `/musicbox:music`.
 
-## Songs in v1.0.3
+## Songs in v1.0.4
 
 1. `supernatural` - supernatural / Ariana Grande
 2. `yes_and` - yes, and? / Ariana Grande
@@ -37,6 +37,10 @@ Only `/music` is registered for normal use. Bukkit may still expose the namespac
 11. `drive` - Drive / Ed Sheeran
 12. `just_keep_watching` - Just Keep Watching / Tate McRae
 13. `messy` - Messy / ROSE
+14. `main_theme_eu4` - Main Theme (From the Europa Universalis IV Soundtrack) / Andreas Waldetoft
+15. `deep_space_travels` - Deep Space Travels / Andreas Waldetoft
+16. `main_theme_allies` - Main Theme: Allies / Andreas Waldetoft
+17. `operation_barbarossa` - Operation Barbarossa / Andreas Waldetoft
 
 ## Resource pack
 
@@ -45,13 +49,13 @@ The server must provide a resource pack containing sound events under the `music
 Current pack URL used by the server:
 
 ```text
-https://gh-proxy.com/https://raw.githubusercontent.com/CSXianShi/mc-music/67c72ae7266e297e61eda8cee87e874b6dce8ff5/musicpack.zip
+https://gh-proxy.com/https://raw.githubusercontent.com/CSXianShi/mc-music/77bcfd0058e8e54ae53dcbf0d8356378a9998b4c/musicpack.zip
 ```
 
 SHA1:
 
 ```text
-e20540e8ca6b9b7797afb1981252821f1e2c6c7e
+6042f6113c742470ba6855b4a77ba2c0d790a66e
 ```
 
 ## Build
@@ -69,6 +73,10 @@ jar cMf MusicBox.jar -C build/classes .
 Copy `MusicBox.jar` into the server `plugins/` directory and restart the server.
 
 ## Changelog
+
+### v1.0.4
+
+- Expanded the playlist to 17 songs with Andreas Waldetoft's four current top tracks on Deezer.
 
 ### v1.0.3
 
